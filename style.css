@@ -1,0 +1,61 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0; 
+    background-color: #f0f0f0; 
+    font-family: 'Inter', sans-serif; 
+}
+
+.outer-box {
+    padding: 30px; 
+    border: 2px solid #333;
+    background-color: #a0a0a0;
+    width: max-content;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.inner-box {
+    background-color: white;
+    padding: 20px; 
+    border-radius: 15px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 3em; 
+    color: #5cbd71; 
+    margin-bottom: 20px; 
+}
+
+
+button {
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px; 
+    font-size: 1.2em; 
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease; 
+    margin: 10px; 
+    width: 150px; 
+}
+
+#deposit-button {
+    background-color: #3fc75f;
+}
+
+#deposit-button:hover {
+    background-color: #218838; 
+    transform: translateY(-2px); 
+}
+
+#withdrawn-button { 
+    background-color: #fa2828; 
+}
+
+#withdrawn-button:hover {
+    background-color: #c82333; 
+    transform: translateY(-2px);
+}
